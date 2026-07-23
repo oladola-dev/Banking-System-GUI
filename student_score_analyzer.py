@@ -20,13 +20,13 @@ def find_top_student(scores):
     return top_student, top_score
 
 def main():
-    print("📘 Student Score Analyzer")
+    print("Student Score Analyzer")
     scores = get_student_data()
 
     average = calculate_average(scores)
     top_student, top_score = find_top_student(scores)
 
-    print("\n📊 Results:")
+    print("\n Results:")
     print(f"Average Score: {average:.2f}")
     print(f"Top Student: {top_student} with {top_score} points")
 
